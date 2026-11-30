@@ -71,13 +71,13 @@
     "docs:states": "node scripts/build-data.mjs && node scripts/states-table.mjs --write"
   },
   "devDependencies": {
-    "@types/node": "^22.18.0",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@types/node": "^22.20.7",
+    "@vitest/coverage-v8": "^5.1.2",
     "ajv": "^8.17.1",
     "ajv-formats": "^3.0.1",
     "tsup": "^8.5.0",
     "typescript": "^5.9.3",
-    "vitest": "^5.1.1",
+    "vitest": "^5.1.2",
     "yaml": "^2.8.1"
   }
 }
